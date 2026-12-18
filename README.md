@@ -4,7 +4,7 @@
 
 Backend of [RGBAST](https://rgbast.com), a color palette editor that keeps the full history of every palette: each save is a snapshot, you can branch, merge and go back to any version.
 
-Built with FastAPI, SQLModel and PostgreSQL. The frontend lives in [rgbast-web](https://github.com/thameiu/rgbast-web).
+Built with FastAPI, SQLModel and PostgreSQL. The frontend lives in [rgbast-web](https://github.com/rgbast/rgbast-web).
 
 Production API: https://api.rgbast.com
 
